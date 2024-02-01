@@ -9,7 +9,7 @@ Based on our testing and experience, we recommend using Ubuntu 22.04.3 LTS with 
 
 ### CUDA
 
-To optimize the duration of your calculation, SignalSnap offers GPU computing using ArrayFire library. In the case of using an Nvidia Graphic card, you need to use the CUDA backend. Consequently, installing CUDA Toolkit is essential. To learn about the compatibility of CUDA with your GPU, look at [Your GPU Compute Capability](https://developer.nvidia.com/cuda-gpus) provided by Nvidia. 
+To optimize the duration of your calculation, QuantumCatch offers GPU computing using ArrayFire library. In the case of using an Nvidia Graphic card, you need to use the CUDA backend. Consequently, installing CUDA Toolkit is essential. To learn about the compatibility of CUDA with your GPU, look at [Your GPU Compute Capability](https://developer.nvidia.com/cuda-gpus) provided by Nvidia. 
 
 Once you have confirmed that your GPU is compatible, you can proceed with installing the CUDA Toolkit. The installation procedure for compatible target platforms is provided [here](https://developer.nvidia.com/cuda-downloads). However, we can confirm the compatibility of [this](https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Ubuntu&target_version=22.04&target_type=deb_network) particular installer. In the last step of the installation `sudo apt-get -y install cuda`, you might encounter errors due to dependency issues. **If and only if you experience such issues**, it is recommended to use the `aptitude` package manager to resolve them (as described below). Otherwise, you can proceed to the next part of the installation guide, which covers the installation of Arrayfire.
 
@@ -69,7 +69,7 @@ sudo apt-get update
 sudo apt-get install arrayfire
 ```
 
-## Installing SignalSnap
+## Installing QuantumCatch
 
-Installation of SignalSnap can be done using `pip`. 
-Note that as of today, SignalSnap is compatible with Python versions older than 3.11. A more detailed description of dependencies can be found [here](https://github.com/MarkusSifft/SignalSnap/blob/master/pyproject.toml).
+Installation of QuantumCatch can be done using `pip`. 
+Note that as of today, QuantumCatch is compatible with Python versions older than 3.11. A more detailed description of dependencies can be found [here](https://github.com/MarkusSifft/QuantumCatch/blob/master/pyproject.toml).
